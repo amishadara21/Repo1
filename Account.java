@@ -15,6 +15,9 @@ public class Account{
 	this.balance=balance;
 
   }
+  public Account(int acc_no){
+  this acc_no=acc_no;
+  }
   public double calValue(){
 	  return balance*roi/100;
   }
